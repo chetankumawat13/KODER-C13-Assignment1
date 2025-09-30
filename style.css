@@ -1,0 +1,128 @@
+@font-face {
+    font-family: f1;
+    src: url(./FaqroExtendedExpandTrialItalic-j9Dj7.ttf);
+}
+@font-face {
+    font-family: f2;
+    src: url(/BlinkGastonPersonalUseRegular-OVjKA.otf);
+}
+@font-face {
+    font-family: f3;
+    src: url(/Goingsmooth-7BABD.ttf);
+}
+@font-face {
+    font-family: f4;
+    src: url(/RogenzDemo-xRqrq.ttf);
+}
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+
+.username{
+    font-size: 100px;
+    text-align: center;
+    text-transform: uppercase;
+    background-color: aqua;
+    font-family: f1;
+}
+.userd{
+    font-size: 100px;
+    text-align: center;
+    text-transform: capitalize;
+    background-color: aqua;
+    font-family: f2;
+}
+
+.ab{
+    text-align: center;
+    background-color: rgb(197, 240, 240);
+    text-transform: uppercase;
+    font-family: f1;
+    font-size: 50px;
+}
+
+.abd{
+    text-align: center;
+    background-color: rgb(197, 240, 240);
+    text-transform: uppercase;
+    font-family: f2;
+    font-size: 40px;
+    letter-spacing: 10px;
+}
+
+.edc{
+    background-color: blanchedalmond;
+}
+
+.ed{
+    text-align: center;
+    background-color: blanchedalmond;
+    text-transform: uppercase;
+    font-family: f1;
+    font-size: 50px;
+}
+
+.edd{
+    text-align: center;
+    text-transform: uppercase;
+    font-family: f2;
+    font-size: 40px;
+    letter-spacing: 10px;
+}
+
+.sk{
+    text-align: center;
+    background-color: pink;
+    text-transform: uppercase;
+    font-family: f1;
+    font-size: 50px;
+}
+
+.skd{
+    text-align: center;
+    background-color: pink;
+    text-transform: uppercase;
+    font-family: f2;
+    font-size: 40px;
+    letter-spacing: 10px;
+}
+
+.pr{
+    text-align: center;
+    background-color: rgb(232, 83, 83);
+    text-transform: uppercase;
+    font-family: f1;
+    font-size: 50px;
+}
+
+.prd{
+    text-align: center;
+    background-color: rgb(232, 83, 83);
+    text-transform: uppercase;
+    font-family: f2;
+    font-size: 40px;
+    letter-spacing: 10px;
+}
+
+.cm{
+    text-align: center;
+    background-color: plum;
+    text-transform: uppercase;
+    font-family: f1;
+    font-size: 50px;
+}
+
+.cmd{
+    text-align: center;
+    background-color: plum;
+    text-transform: uppercase;
+    font-family: f3;
+    font-size: 40px;
+    letter-spacing: 10px;
+}
